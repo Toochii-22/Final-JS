@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "nombre": "Aire Acondicionado BGH",
+        "precio": 30000,
+        "imagen": "assets/img/aire acondicionado BGH.webp"
+    },
+    {
+        "id": 2,
+        "nombre": "Cocina Drean",
+        "precio": 15000,
+        "imagen": "assets/img/cocina Drean.webp"
+    },
+    {
+        "id": 3,
+        "nombre": "Heladera Drean",
+        "precio": 17000,
+        "imagen": "assets/img/heladera Drean.webp"
+    },
+    {
+        "id": 4,
+        "nombre": "JBL Go 4",
+        "precio": 5000,
+        "imagen": "assets/img/JBL go 4.webp"
+    },
+    {
+        "id": 5,
+        "nombre": "Microondas Drean",
+        "precio": 12000,
+        "imagen": "assets/img/microondas Drean.webp"
+    },
+    {
+        "id": 6,
+        "nombre": "Plancha Philco",
+        "precio": 3000,
+        "imagen": "assets/img/plancha Philco.webp"
+    }
+]
