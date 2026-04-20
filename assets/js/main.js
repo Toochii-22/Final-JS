@@ -5,7 +5,7 @@ const totalSpan = document.getElementById("total")
 let productos = []
 let cartProducts = JSON.parse(localStorage.getItem("cartProducts")) || []
 
-// 🔵 FETCH productos (tu JSON)
+// FETCH productos 
 fetch("./assets/js/productos.json")
     .then(res => res.json())
     .then(data => {
@@ -13,7 +13,7 @@ fetch("./assets/js/productos.json")
         renderProductos()
     })
 
-// 🟢 Render productos
+// Render productos
 function renderProductos() {
     productsContainer.innerHTML = ""
 
@@ -32,7 +32,7 @@ function renderProductos() {
     })
 }
 
-// 🟡 Agregar producto
+// Agregar producto
 productsContainer.addEventListener("click", (e) => {
     if (e.target.classList.contains("productoAgregar")) {
         const id = parseInt(e.target.dataset.id)
@@ -62,7 +62,7 @@ productsContainer.addEventListener("click", (e) => {
     }
 })
 
-// 🔴 Render carrito
+// Render carrito
 function renderCarrito() {
     cartContainer.innerHTML = ""
 
@@ -89,7 +89,7 @@ function renderCarrito() {
     actualizarTotal()
 }
 
-// 🟠 Eventos carrito
+// Eventos carrito
 cartContainer.addEventListener("click", (e) => {
     const id = parseInt(e.target.dataset.id)
     const producto = cartProducts.find(p => p.id === id)
@@ -125,12 +125,12 @@ cartContainer.addEventListener("click", (e) => {
     renderCarrito()
 })
 
-// 💾 Guardar
+// Guardar
 function guardarCarrito() {
     localStorage.setItem("cartProducts", JSON.stringify(cartProducts))
 }
 
-// 💰 Total
+// Total
 function actualizarTotal() {
     const total = cartProducts.reduce((acc, prod) => {
         return acc + prod.precio * prod.cantidad
